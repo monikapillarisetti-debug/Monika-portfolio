@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Student Portfolio Website">
+<title>Student Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root{
+--bg:#0b1020;--card:rgba(255,255,255,.08);--text:#fff;--accent:#6ee7ff;--accent2:#8b5cf6;
+}
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Poppins,sans-serif;background:linear-gradient(135deg,#0b1020,#141b38);color:var(--text)}
+nav{position:fixed;top:0;width:100%;backdrop-filter:blur(10px);background:rgba(0,0,0,.3);padding:15px;z-index:99}
+nav ul{display:flex;gap:20px;justify-content:center;list-style:none}
+nav a{color:white;text-decoration:none}
+section{padding:90px 8%}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.hero img{width:180px;height:180px;border-radius:50%;border:4px solid var(--accent)}
+.btn{padding:12px 24px;border:none;border-radius:30px;margin:8px;background:linear-gradient(45deg,var(--accent),var(--accent2));color:#fff;text-decoration:none}
+.glass{background:var(--card);backdrop-filter:blur(15px);border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:25px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.skill{margin:10px 0}
+.bar{height:10px;background:#222;border-radius:20px;overflow:hidden}
+.fill{height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2));width:0}
+.card{transition:.3s}
+.card:hover{transform:translateY(-8px)}
+.timeline{border-left:3px solid var(--accent);padding-left:20px}
+footer{text-align:center;padding:30px}
+#topBtn{position:fixed;bottom:20px;right:20px;padding:12px;border:none;border-radius:50%;display:none}
+.whatsapp{position:fixed;left:20px;bottom:20px;font-size:30px;color:#25D366}
+@media(max-width:768px){section{padding:80px 5%}}
+</style>
+</head>
+<body>
+
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section id="home" class="hero">
+<img src="https://via.placeholder.com/180" alt="Profile">
+<h1>Your Name</h1>
+<h2 id="typing"></h2>
+<div>
+<a href="#" class="btn">Download Resume</a>
+<a href="#contact" class="btn">Contact Me</a>
+</div>
+</section>
+
+<section id="about">
+<div class="glass">
+<h2>About Me</h2>
+<p>Aspiring Software Engineer passionate about technology and innovation.</p>
+<p>Career Objective: Build impactful software solutions.</p>
+</div>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<div class="timeline glass">
+<h3>B.Tech Computer Science</h3>
+<p>College Name | 2023-2027 | CGPA: 8.8</p>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="glass">
+<div class="skill">HTML<div class="bar"><div class="fill" data-width="95%"></div></div></div>
+<div class="skill">CSS<div class="bar"><div class="fill" data-width="90%"></div></div></div>
+<div class="skill">JavaScript<div class="bar"><div class="fill" data-width="85%"></div></div></div>
+<div class="skill">Python<div class="bar"><div class="fill" data-width="88%"></div></div></div>
+<div class="skill">Java<div class="bar"><div class="fill" data-width="80%"></div></div></div>
+<div class="skill">Networking<div class="bar"><div class="fill" data-width="75%"></div></div></div>
+<div class="skill">Cloud Computing<div class="bar"><div class="fill" data-width="78%"></div></div></div>
+<div class="skill">Artificial Intelligence<div class="bar"><div class="fill" data-width="82%"></div></div></div>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="grid">
+<div class="glass card"><h3>Project 1</h3><p>Description</p></div>
+<div class="glass card"><h3>Project 2</h3><p>Description</p></div>
+<div class="glass card"><h3>Project 3</h3><p>Description</p></div>
+</div>
+</section>
+
+<section>
+<h2>Certifications</h2>
+<div class="grid">
+<div class="glass">Cisco</div>
+<div class="glass">AI</div>
+<div class="glass">Cloud</div>
+<div class="glass">Programming</div>
+</div>
+</section>
+
+<section>
+<h2>Achievements</h2>
+<div class="glass">
+<ul>
+<li>Hackathon Winner</li>
+<li>Workshop Participant</li>
+<li>Coding Competition Finalist</li>
+</ul>
+</div>
+</section>
+
+<section>
+<h2>Internship Experience</h2>
+<div class="glass">
+<p>Company Name | Software Intern | 2 Months</p>
+</div>
+</section>
+
+<section>
+<h2>Coding Profiles</h2>
+<div class="grid">
+<div class="glass"><i class="fab fa-github"></i> GitHub</div>
+<div class="glass"><i class="fab fa-linkedin"></i> LinkedIn</div>
+<div class="glass">LeetCode</div>
+<div class="glass">HackerRank</div>
+<div class="glass">CodeChef</div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<div class="glass">
+<form>
+<input style="width:100%;padding:10px;margin:5px 0" placeholder="Name">
+<input style="width:100%;padding:10px;margin:5px 0" placeholder="Email">
+<textarea style="width:100%;padding:10px;margin:5px 0" placeholder="Message"></textarea>
+<button class="btn">Send</button>
+</form>
+</div>
+</section>
+
+<footer>
+© 2026 Student Portfolio
+</footer>
+
+<a class="whatsapp" href="#"><i class="fab fa-whatsapp"></i></a>
+<button id="topBtn">↑</button>
+
+<script>
+const text="Aspiring Software Engineer";
+let i=0;
+function type(){
+if(i<text.length){
+document.getElementById("typing").innerHTML+=text.charAt(i);
+i++;setTimeout(type,100);
+}}
+type();
+
+const fills=document.querySelectorAll(".fill");
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(e=>{
+if(e.isIntersecting){
+e.target.style.width=e.target.dataset.width;
+}
+});
+});
+fills.forEach(f=>observer.observe(f));
+
+const topBtn=document.getElementById("topBtn");
+window.onscroll=()=>{
+topBtn.style.display=window.scrollY>300?"block":"none";
+}
+topBtn.onclick=()=>window.scrollTo({top:0,behavior:"smooth"});
+</script>
+</body>
+</html>
